@@ -1,4 +1,4 @@
-# Course Challenge — Python packages
+# Course Challenge: Python packages
 # Python 3.15
 
 # data handling

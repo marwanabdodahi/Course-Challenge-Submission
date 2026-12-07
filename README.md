@@ -1,6 +1,6 @@
 # Space Weather & Satellite Solar Array Telemetry Analytics
 
-Course Challenge — Data Analysis & Algorithm Engineering
+Course Challenge: Data Analysis & Algorithm Engineering
 
 ## Files
 
@@ -16,7 +16,7 @@ Course Challenge — Data Analysis & Algorithm Engineering
 
 ## How to run
 
-**Google Colab:** [Open in Colab](https://colab.research.google.com/github/marwanabdodahi/Course-Challenge-Submission/blob/main/Course_Challenge_Solution.ipynb) and choose *Runtime → Run all*. The first cell downloads the data automatically.
+**Google Colab:** [Open in Colab](https://colab.research.google.com/github/marwanabdodahi/Course-Challenge-Submission/blob/main/Course_Challenge_Solution.ipynb) and choose *Runtime > Run all*. The first cell downloads the data automatically.
 
 **Locally:**
 
