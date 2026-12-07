@@ -1,0 +1,5 @@
+event,published UT,5-min SYM-H,row clock,time column,row clock − published [min],time column − published [min]
+"SI+ peak, +88 nT",17:15,79.4,17:10,17:25,-5.0,10.0
+"1st minimum, -183 nT",19:21,-178.4,19:20,19:35,-1.0,14.0
+"2nd minimum, -354 nT",23:12,-334.6,23:10,23:25,-2.0,13.0
+"storm minimum, -518 nT",02:14,-497.0,02:15,02:30,1.0,16.0
